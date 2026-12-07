@@ -1,0 +1,57 @@
+/* Elexea: marine instrument palette. Salt-white panels, deep-sea ink, sea teal, signal orange. */
+:root {
+  font-family: 'Geist Variable', 'Geist', system-ui, sans-serif;
+  color-scheme: light;
+  --color-page: #edf1f0;
+  --color-surround: #e4eae9;
+  --color-surface: #fbfcfb;
+  --color-surface-2: #f2f5f4;
+  --color-border: #d3dcda;
+  --color-line-strong: #aebdba;
+  --color-grid: rgb(11 31 42 / 5.5%);
+  --color-text: #0b1f2a;
+  --color-text-secondary: #3c5460;
+  --color-muted: #556b73;
+  --color-nav-muted: #5d737b;
+  --color-brand: #0a6f6b;
+  --color-brand-ink: #f4fbfa;
+  --color-brand-soft: rgb(10 111 107 / 9%);
+  --color-signal: #f26a1b;
+  --color-active: #17875a;
+  --color-warning: #b8730f;
+  --color-danger: #cc3318;
+  --color-short-rest: #2f6fd6;
+  --color-deep-rest: #7a52c7;
+  --color-ready: #8a9aa0;
+  --color-tube: #e6ecea;
+  --font-technical: 'Geist Mono Variable', 'Geist Mono', ui-monospace, monospace;
+  --radius-card: 10px;
+  --radius-panel: 12px;
+  --shadow-card: 0 1px 0 rgb(11 31 42 / 4%), 0 6px 18px -10px rgb(11 31 42 / 18%);
+  --shadow-raised: 0 1px 0 rgb(11 31 42 / 5%), 0 14px 32px -18px rgb(11 31 42 / 35%);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-page: #071318;
+  --color-surround: #050e12;
+  --color-surface: #0c1c22;
+  --color-surface-2: #10242b;
+  --color-border: #1b333d;
+  --color-line-strong: #2b4954;
+  --color-grid: rgb(170 220 215 / 4.5%);
+  --color-text: #e3eced;
+  --color-text-secondary: #a2b5ba;
+  --color-muted: #7c949a;
+  --color-nav-muted: #738b91;
+  --color-brand: #3cbcac;
+  --color-brand-ink: #06201d;
+  --color-brand-soft: rgb(60 188 172 / 12%);
+  --color-signal: #ff8a3d;
+  --color-active: #3dbd85;
+  --color-warning: #e2a63e;
+  --color-danger: #f2664b;
+  --color-tube: #122b33;
+  --shadow-card: 0 1px 0 rgb(255 255 255 / 2%) inset;
+  --shadow-raised: 0 20px 40px -24px rgb(0 0 0 / 70%);
+}
